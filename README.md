@@ -92,11 +92,12 @@ Everything profiled for Railway is published on APIs.io rather than in this repo
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### AsyncAPI (1)
+#### AsyncAPI (2)
 
 Event-driven and webhook contracts.
 
 - [Railway GraphQL Subscriptions (WebSocket)](https://apis.io/asyncapis/railway-app/railway-app-asyncapi/)
+- [Railway App Webhooks](https://apis.io/asyncapis/railway-app/railway-app-webhooks/)
 
 #### Event channels (4)
 
@@ -113,42 +114,50 @@ GraphQL schemas.
 
 - [Railway GraphQL Public API](https://apis.io/graphqls/railway-app/railway-app-graphql/)
 
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Railway Agentic Access](https://apis.io/agentic-access/railway-app/railway-app-agentic-access/)
+
 #### Collections (1)
 
 Postman and Open Collection request collections.
 
 - [Railway GraphQL Public API](https://apis.io/collections/railway-app/open-railway-app/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Railway — asyncapi rules](https://apis.io/rules/railway-app/railway-app-asyncapi-spectral-rules/)
+- [Railway API Rules](https://apis.io/rules/railway-app/railway-app-rules/)
 
-#### Security (2)
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Railway App Domain Security](https://apis.io/security/railway-app/railway-app-domain-security/)
-- [Railway App Trust Center](https://apis.io/security/railway-app/railway-app-trust-center/)
+- [Railway Authentication](https://apis.io/security/railway-app/railway-app-authentication/)
+- [Railway Domain Security](https://apis.io/security/railway-app/railway-app-domain-security/)
+- [Railway Trust Center](https://apis.io/security/railway-app/railway-app-trust-center/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Railway App Plans Pricing](https://apis.io/plans/railway-app/railway-app-plans-pricing/)
+- [Railway Plans Pricing](https://apis.io/plans/railway-app/railway-app-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Railway App Rate Limits](https://apis.io/rate-limits/railway-app/railway-app-rate-limits/)
+- [Railway Rate Limits](https://apis.io/rate-limits/railway-app/railway-app-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Railway App Finops](https://apis.io/finops/railway-app/railway-app-finops/)
+- [Railway Finops](https://apis.io/finops/railway-app/railway-app-finops/)
 
 ## Where to find this API
 
@@ -156,23 +165,32 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://railway.com/)
 - [Documentation](https://docs.railway.com)
+- [Getting started](https://docs.railway.com/quick-start)
+- [API reference](https://docs.railway.com/reference/accounts)
+- [Pricing](https://railway.com/pricing)
+- [Support](https://blog.railway.com/support)
+- [Changelog](https://railway.com/changelog)
 - [Blog](https://blog.railway.com/rss.xml)
+- [Compliance](https://trust.railway.com/)
+- [Terms of service](https://railway.com/legal/terms)
+- [Privacy policy](https://railway.com/legal/privacy)
 - [GitHub](https://github.com/railwayapp)
+- [Status](https://status.railway.com)
 
 ## API Evangelist rating
 
-**Kin Score 28.6** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 28.0** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 71.4 |
+| Discoverability | 78.6 |
 | Contract quality | 49.6 |
 | Contract governance | 11.4 |
-| Operational transparency | 10.5 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 19.0 |
-| Access clarity | 15.8 |
+| Access clarity | 12.8 |
 
-**Agent readiness 14.7** — agent-aware
+**Agent readiness 15.4** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -185,18 +203,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | — |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 4.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/railway-app/](https://apis.io/providers/railway-app/).
 
