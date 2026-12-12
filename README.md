@@ -72,9 +72,8 @@ Railway is a cloud application deployment platform (PaaS) that builds, deploys, 
 
 Everything profiled for Railway is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/railway-app/](https://apis.io/providers/railway-app/)** — or go straight to one of the APIs or properties below.
 
-### APIs (13)
+### APIs (14)
 
-- [Railway Projects API](https://apis.io/apis/railway-app/railway-app-projects-api/) — GraphQL operations for creating, reading, updating, and deleting Railway projects - the top-level container for services and environments. Queries include…
 - [Railway Services API](https://apis.io/apis/railway-app/railway-app-services-api/) — GraphQL operations for managing services and their per-environment service instances. Queries include service and serviceInstance; mutations include…
 - [Railway Deployments API](https://apis.io/apis/railway-app/railway-app-deployments-api/) — GraphQL operations for triggering and managing deployments. Queries include deployment and deployments; mutations include serviceInstanceDeployV2,…
 - [Railway Environments API](https://apis.io/apis/railway-app/railway-app-environments-api/) — GraphQL operations for isolated project environments (for example production and staging). Queries include environment and environments; mutations include…
@@ -87,6 +86,8 @@ Everything profiled for Railway is published on APIs.io rather than in this repo
 - [Railway Teams and Workspaces API](https://apis.io/apis/railway-app/railway-app-teams-api/) — GraphQL operations for the authenticated account, its workspaces, teams, and members. Queries include me, workspace, and workspaces; mutations include…
 - [Railway Webhooks API](https://apis.io/apis/railway-app/railway-app-webhooks-api/) — GraphQL operations for project webhooks that notify external URLs of deployment status changes. Queries include projectWebhooks; mutations include…
 - [Railway Logs API](https://apis.io/apis/railway-app/railway-app-logs-api/) — GraphQL log surface for builds, deployments, environments, and HTTP traffic. Available both as point-in-time queries (buildLogs, deploymentLogs,…
+- [Railway OAuth API](https://apis.io/apis/railway-app/railway-app-oauth-api/) — The Oauth API from Railway, for oauth.
+- [Railway Graph QL API](https://apis.io/apis/railway-app/railway-app-graph-ql-api/) — The Graph QL API from Railway, for graph ql.
 
 ### Published properties
 
@@ -120,6 +121,23 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Railway Agentic Access](https://apis.io/agentic-access/railway-app/railway-app-agentic-access/)
 
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [ClientRegistrationRequest](https://apis.io/schemas/railway-app/railway-app-client-registration-request/)
+- [DeviceAuthorizationResponse](https://apis.io/schemas/railway-app/railway-app-device-authorization-response/)
+- [GraphQLRequest](https://apis.io/schemas/railway-app/railway-app-graph-qlrequest/)
+- [GraphQLResponse](https://apis.io/schemas/railway-app/railway-app-graph-qlresponse/)
+- [TokenRequest](https://apis.io/schemas/railway-app/railway-app-token-request/)
+- [TokenResponse](https://apis.io/schemas/railway-app/railway-app-token-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Railway App Context](https://apis.io/jsonld/railway-app/railway-app-context/)
+
 #### Collections (1)
 
 Postman and Open Collection request collections.
@@ -140,6 +158,12 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Railway Authentication](https://apis.io/security/railway-app/railway-app-authentication/)
 - [Railway Domain Security](https://apis.io/security/railway-app/railway-app-domain-security/)
 - [Railway Trust Center](https://apis.io/security/railway-app/railway-app-trust-center/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Railway Scopes](https://apis.io/scopes/railway-app/railway-app-scopes/)
 
 #### Plans and pricing (1)
 
